@@ -1,6 +1,6 @@
 # Prompt 2: the hands
 
-Give this to the model that writes the code (in the video: Opus 5.6). Do not attach any image.
+Give this to the model that writes the code (in the story: Opus 5.6). Do not attach any image.
 
 ---
 

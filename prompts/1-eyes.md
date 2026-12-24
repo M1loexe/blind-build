@@ -1,6 +1,6 @@
 # Prompt 1: the eyes
 
-Give this to the model that gets the photos (in the video: Astra 6.3). Attach 4 to 8 reference photos: front, rear, side, wheel, lights, badge.
+Give this to the model that gets the photos (in the story: Astra 6.3). Attach 4 to 8 reference photos: front, rear, side, wheel, lights, badge.
 
 ---
 
