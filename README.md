@@ -6,7 +6,7 @@ This repo has the prompts for that setup, and a Mercedes-Maybach S 680 (2026 fac
 
 ![Boxes, wireframe, clay, paint](media/steps.jpg)
 
-[Watch the video](media/blind_build_720.mp4)
+[Watch the video](https://m1loexe.github.io/blind-build/media/blind_build_720.mp4)
 
 ## What's inside
 
