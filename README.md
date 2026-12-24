@@ -38,10 +38,10 @@ The body is one lofted skin of 111,200 triangles. Each cross-section comes from 
 
 ## What is real and what is staged
 
-- **Real:** the code in `src/`. Claude Opus 5.6 wrote it in Claude Code. The small viewport and the code on the right side of the video come from this repo, with some lines shortened to fit.
-- **Staged:** the conversation between Astra 6.3 and Opus 5.6 in the video is a script. Astra did not take part in this build, and there is no such built-in feature.
-- **Not blind this time:** Opus had seen frames of the clip before writing the model, and looked at its own renders to fix mistakes.
-- **The big car in the middle of the video is a separate clip.** It is not a render of this code.
+- **Real:** the code in `src/`. Claude Opus 5.6 wrote it in Claude Code. The picture above shows this model.
+- **Separate:** the car in the video. It is a different render, not this code, and Opus and Astra did not build it. The sound was added afterwards.
+- **Made up:** the story of Astra 6.3 and Opus 5.6 building the car together. Astra did not take part, and there is no such built-in feature.
+- **Not blind this time:** Opus had seen frames of the video before writing the model, and looked at its own renders to fix mistakes.
 - The prompts describe a setup you can run with any two models. The full two-model loop has not been tested end to end yet.
 
 ## Numbers
